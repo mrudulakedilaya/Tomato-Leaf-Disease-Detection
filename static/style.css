@@ -1,0 +1,159 @@
+/* General */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f6fff7;
+  color: #1b3d1f;
+}
+
+/* Navbar */
+header {
+  background-color: #2e7d32;
+  color: white;
+  padding: 15px 0;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+.logo {
+  font-weight: 600;
+  font-size: 1.4rem;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.nav-links a:hover,
+.nav-links a.active {
+  color: #c5e1a5;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(to right, #388e3c, #66bb6a);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+.hero h1 span {
+  color: #dcedc8;
+}
+.btn {
+  background-color: white;
+  color: #2e7d32;
+  padding: 12px 25px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+.btn:hover {
+  background-color: #c5e1a5;
+  color: #1b3d1f;
+}
+
+/* Features */
+.features {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  padding: 50px 20px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.feature {
+  width: 30%;
+  min-width: 250px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 25px;
+}
+
+/* Banner */
+.banner {
+  background: linear-gradient(to right, #388e3c, #2e7d32);
+  color: white;
+  text-align: center;
+  padding: 60px 0;
+}
+
+/* About Page */
+.about-content {
+  padding: 40px 80px;
+  line-height: 1.8;
+}
+.about-content ul {
+  list-style-type: circle;
+  margin-left: 40px;
+}
+
+/* Predict Page */
+.predict-section {
+  text-align: center;
+  padding: 50px 20px;
+}
+.predict-section input {
+  margin: 15px;
+  padding: 10px;
+}
+.preview-img {
+  width: 250px;
+  height: auto;
+  border-radius: 10px;
+  margin-top: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.predict-btn {
+  background-color: #388e3c;
+  color: white;
+  margin-top: 20px;
+}
+.predict-btn:hover {
+  background-color: #2e7d32;
+}
+
+/* Footer */
+footer {
+  background-color: #2e7d32;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+/* Result Card */
+.result-card {
+  margin-top: 40px;
+  display: inline-block;
+  background: linear-gradient(135deg, #a5d6a7, #66bb6a);
+  padding: 25px 30px;
+  border-radius: 15px;
+  color: #1b3d1f;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.result-card h3 span {
+  color: #1b5e20;
+}
+
+.error {
+  color: red;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}

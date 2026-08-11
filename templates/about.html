@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Tomato Leaf Disease Detection</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <h2 class="logo">🍅 Tomato Leaf Disease Detection</h2>
+      <ul class="nav-links">
+        <li><a href="{{ url_for('home') }}">Home</a></li>
+        <li><a href="{{ url_for('about') }}">About</a></li>
+        <li><a href="{{ url_for('predict') }}">Predict</a></li>
+
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Banner -->
+  <section class="banner">
+    <h1>About The Project</h1>
+  </section>
+
+  <!-- Content -->
+  <section class="about-content">
+    <h2>Our Mission</h2>
+    <p>
+      This project helps farmers and agricultural researchers by automatically identifying tomato leaf diseases 
+      such as <strong>Early Blight</strong>, <strong>Late Blight</strong>, and <strong>Leaf Mold</strong> using 
+      <strong>Machine Learning algorithms</strong>. The Random Forest classifier achieved over 90% accuracy.
+    </p>
+
+    <h2>Technologies Used</h2>
+    <ul>
+      <li>Python, OpenCV, Scikit-learn</li>
+      <li>HOG + Color Histogram + GLCM Features</li>
+      <li>Random Forest Machine Learning Model</li>
+    </ul>
+
+    <h2>Objective</h2>
+    <p>
+      Provide a simple, green-friendly tool for early disease detection and prevention of crop loss.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Tomato Leaf Disease Detection</p> 
+  </footer>
+</body>
+</html>

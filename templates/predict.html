@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Predict | Tomato Leaf Disease Detection</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <h2 class="logo">🍅 Tomato Leaf Disease Detection</h2>
+      <ul class="nav-links">
+        <li><a href="{{ url_for('home') }}">Home</a></li>
+        <li><a href="{{ url_for('about') }}">About</a></li>
+        <li><a href="{{ url_for('predict') }}" class="active">Predict</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Banner -->
+  <section class="banner">
+    <h1>Predict Tomato Leaf Disease</h1>
+  </section>
+
+  <!-- Upload Form -->
+  <section class="predict-section">
+    <h2>Upload a Leaf Image</h2>
+    <p>Choose an image of a tomato leaf to detect the disease condition.</p>
+
+    <form action="{{ url_for('predict') }}" method="POST" enctype="multipart/form-data">
+      <input type="file" name="image" accept="image/*" required>
+      <button type="submit" class="btn predict-btn">Predict Disease</button>
+    </form>
+
+    {% if image_url %}
+      <div class="result-card">
+        <img src="{{ url_for('static', filename=image_url) }}" alt="Uploaded Image" class="preview-img">
+        <h3>Prediction: <span>{{ prediction }}</span></h3>
+      </div>
+    {% elif error %}
+      <p class="error">{{ error }}</p>
+    {% endif %}
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Tomato Leaf Disease Detection</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,8 @@
+dataset/
+static/uploads/
+tomato_leaf_rf_model.pkl
+
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/

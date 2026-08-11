@@ -1,0 +1,53 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tomato Leaf Disease Detection</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <h2 class="logo">🍅 Tomato Leaf Disease Detection</h2>
+      <ul class="nav-links">
+        <li><a href="{{ url_for('home') }}">Home</a></li>
+        <li><a href="{{ url_for('about') }}">About</a></li>
+        <li><a href="{{ url_for('predict') }}">Predict</a></li>
+
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Detect Tomato Leaf Diseases Using <span>Machine Learning</span></h1>
+      <p>Accurately identify Early Blight, Late Blight, Leaf Mold, and Healthy leaves.</p>
+      <a href="{{ url_for('predict') }}" class="btn">Try Prediction</a>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <div class="feature">
+      <h3>🌿 Easy to Use</h3>
+      <p>Upload a tomato leaf image and get instant prediction.</p>
+    </div>
+    <div class="feature">
+      <h3>⚙️ ML Powered</h3>
+      <p>Trained on thousands of tomato leaf images using Random Forest algorithm.</p>
+    </div>
+    <div class="feature">
+      <h3>📈 High Accuracy</h3>
+      <p>Achieves more than 90% detection accuracy on validation data.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Tomato Leaf Disease Detection</p>
+  </footer>
+</body>
+</html>
